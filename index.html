@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Para mi Papá</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="pantalla-inicio">
+        <div class="sello">P</div>
+        <h1>Hola, Papá</h1>
+        <button onclick="abrirRegalo()">ABRIR SOBRE</button>
+    </div>
+
+    <div id="contenido-principal" class="hidden">
+        <nav class="tabs">
+            <button onclick="mostrar('carta')">CARTA</button>
+            <button onclick="mostrar('razones')">RAZONES</button>
+            <button onclick="mostrar('agradecimientos')">AGRADECIMIENTOS</button>
+            <button onclick="mostrar('cuenta')">CUENTA</button>
+        </nav>
+
+        <section id="carta" class="seccion">
+            <h2>Una dedicatoria para ti</h2>
+            <p>Papá, si miro hacia atrás y repaso mi vida, en cada recuerdo valioso estás tú. Gracias por ser el hombre que me enseñó, con el ejemplo y no solo con palabras, lo que significa ser íntegro, fuerte y de buen corazón. Eres el arquitecto de mis mejores valores y la razón por la que camino con la frente en alto. Admiro tu capacidad de levantarte ante cualquier tormenta y tu forma de iluminar los días grises con un solo consejo. No hay regalo en el mundo que pueda igualar el honor de ser tu hijo; gracias por haberme dado no solo la vida, sino la forma correcta de vivirla. Eres, y serás siempre, mi mayor orgullo.</p>
+        </section>
+
+        <section id="razones" class="seccion" style="display:none;">
+            <h2>Por qué eres el mejor</h2>
+            <div style="font-size: 18px; text-align: left; padding: 10px;">
+                <p>1. <b>El criterio:</b> Me enseñaste a pensar por mí mismo. Eso vale oro.</p>
+                <p>2. <b>La lealtad:</b> La familia es lo primero, aunque las cosas se pusieran feas.</p>
+                <p>3. <b>La dureza necesaria:</b> Gracias por no dejarme pasar todas. Me hiciste más capaz.</p>
+                <p>4. <b>Tu estilo:</b> Nunca intentaste ser alguien que no eres para encajar.</p>
+                <p>5. <b>La capacidad de resolver:</b> Si algo se rompe, lo arreglas. Esa actitud es la que intento copiarte.</p>
+                <p>6. <b>La humildad:</b> Nunca te diste aires, eso enseña más que cualquier libro.</p>
+                <p>7. <b>El trabajo duro:</b> Te vi levantarte mil veces. Ese sacrificio no se olvida.</p>
+                <p>8. <b>El respeto:</b> Me enseñaste que a la gente se le respeta por sus actos.</p>
+            </div>
+        </section>
+
+        <section id="agradecimientos" class="seccion" style="display:none;">
+            <h2>Agradecimientos</h2>
+            <div style="font-size: 18px; text-align: left; padding: 10px;">
+                <p>• <b>Lecciones sin palabras:</b> Agradezco más las veces que me dejaste equivocar para aprender.</p>
+                <p>• <b>Escudo invisible:</b> Gracias por haberte tragado tus problemas para que yo creciera tranquilo.</p>
+                <p>• <b>La disciplina:</b> Ahora entiendo que tus "no" evitaron que me perdiera.</p>
+                <p>• <b>Red de seguridad:</b> Saber que si todo se va al carajo, puedo marcarte y estarás ahí. Eso no tiene precio.</p>
+                <p>• <b>Autonomía:</b> Gracias por enseñarme a hacer las cosas por mí mismo.</p>
+                <p>• <b>Paciencia:</b> Sé que no fui el hijo más fácil. Gracias por aguantarme.</p>
+            </div>
+        </section>
+
+        <section id="cuenta" class="seccion" style="display:none;">
+            <h2>Faltan para el próximo Día del Padre</h2>
+            <div class="contenedor-contador">
+                <div class="caja"><span id="dias">00</span><small>DÍAS</small></div>
+                <div class="caja"><span id="horas">00</span><small>HORAS</small></div>
+                <div class="caja"><span id="mins">00</span><small>MIN</small></div>
+                <div class="caja"><span id="segs">00</span><small>SEG</small></div>
+            </div>
+        </section>
+
+       <div style="margin-top: 30px; text-align: center;">
+    <p style="font-size: 16px; color: #ffd700; 
+    margin-bottom: 10px;">Un detalle para ti:</p>
+    <audio id="musica-fondo" 
+    controls style="width: 100%;">
+        <source src="./musica.mp3" 
+        type="audio/mpeg">
+    </audio>
+</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+body {
+    background: #05050a;
+    color: #e0d0a0;
+    font-family: 'Dancing Script', cursive;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+#pantalla-inicio {
+    background: linear-gradient(135deg, #2c3e50, #1a252f);
+    padding: 60px;
+    border: 3px solid #b8860b;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.sello {
+    width: 90px;
+    height: 90px;
+    background: #c0392b;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    font-size: 40px;
+    color: #ffd700;
+    border: 4px double #fff;
+}
+
+#contenido-principal {
+    background: #0f0f1a;
+    padding: 40px;
+    border-radius: 20px;
+    border: 1px solid #2a2a35;
+    width: 450px;
+    text-align: center;
+}
+
+.hidden {
+    display: none;
+}
+
+.seccion {
+    font-size: 20px;
+    line-height: 1.6;
+    margin-top: 20px;
+}
+
+h2 {
+    color: #ffd700;
+    border-bottom: 1px solid #ffd700;
+    padding-bottom: 10px;
+}
+
+.tabs {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-bottom: 20px;
+}
+
+button {
+    cursor: pointer;
+    background: transparent;
+    border: 1px solid #ffd700;
+    color: #ffd700;
+    padding: 8px 12px;
+    font-family: 'Dancing Script', cursive;
+    font-size: 14px;
+    margin: 2px;
+}
+
+.contenedor-contador {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.caja {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid #ffd700;
+    padding: 10px;
+    border-radius: 8px;
+    width: 65px;
+    text-align: center;
+}
+
+.caja span {
+    display: block;
+    font-size: 18px;
+    color: #fff;
+}
+
+.caja small {
+    display: block;
+    font-size: 8px;
+    color: #ffd700;
+
+    audio{
+        width: 100;
+        margin-top: 15px;
+        filter: invert(90%) 
+        hue-rotate(100deg)
+        brightness(0.8)
+    }
+}
